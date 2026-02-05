@@ -1,16 +1,41 @@
-## Hi there 👋
+<h1 align="center">👋 Olá, eu sou Eduardo Antoneli</h1>
 
-<!--
-**EduardoAntoneli/EduardoAntoneli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Desenvolvedor apaixonado por tecnologia, focado em criar projetos práticos<br>
+  utilizando <strong>HTML, CSS e JavaScript</strong>.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  🚀 Em constante evolução no desenvolvimento web front-end
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 Sobre mim
+
+- 📚 Sempre aprendendo e evoluindo através de projetos práticos
+- 🧠 Interesse em boas práticas, organização de código e interfaces modernas
+- 🛠️ Este GitHub registra minha **evolução como programador**
+
+---
+
+## 🛠️ Tecnologias & Ferramentas
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github" />
+</p>
+
+## 📫 Contato
+
+<p align="center">
+  </a>
+  <a href= https://www.linkedin.com/in/eduardoantoneli/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  ⭐ Se gostou dos projetos, não esqueça de dar uma estrela!
+</p>
